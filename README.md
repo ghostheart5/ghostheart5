@@ -1,20 +1,25 @@
-![Dom Radetski — GhostHeart Studios](./pulse.svg)
+![GhostHeart Studios — shattered crimson heart framed in iron thorns](./studio.jpg)
 
-## Some days I write code. Some days I write the line I wish somebody had said to me.
+<p align="center"><a href="https://www.myghostheart.com/"><b>STUDIO</b></a>　 /　 <a href="https://www.myghostheart.com/apps/"><b>APP DEMOS</b></a>　 /　 <a href="https://www.youtube.com/@ghostheart-m95rtk"><b>MUSIC &amp; FILM</b></a></p>
 
-I’m Dom, the developer and songwriter behind **[GhostHeart Studios™](https://www.myghostheart.com/)**. My favorite projects start with a question I’ve asked myself.
+<img align="right" width="29%" src="./crimson.jpg" alt="GhostHeart">
 
-| The question | What I built |
-| :--- | :--- |
-| My whole day just went sideways. Where do I start? | **[Axiomara](https://www.myghostheart.com/apps/)** brings tasks, habits and daily planning together. |
-| If I sell this for $55, how much do I actually keep? | **[Deal Vector](https://www.myghostheart.com/apps/)** helps resellers check fees, profit and margin before buying. |
+## I write code. I write songs. Both start with a fight.
 
-### Behind the studio
+I’m **Dom Radetski**, the developer and songwriter behind GhostHeart Studios™.
 
-I write my own lyrics. With *Freedom Belongs to Everyone*, I took the same question into music and film that I keep coming back to as a developer. **Who’s getting left out?**
+Sometimes the fight is getting a day back on track after the first thing goes wrong. Sometimes it’s getting someone to hear a voice they’ve spent years talking over.
 
-[Watch GhostHeart on YouTube](https://www.youtube.com/@ghostheart-m95rtk) · [Explore the website code](https://github.com/ghostheart5/ghostheart-website) · [Try the app demos](https://www.myghostheart.com/apps/)
+I built **Axiomara** for the first one. I wrote **Freedom Belongs to Everyone** for the second.
 
----
+<br clear="right">
 
-**GhostHeart Protected. GhostHeart built.**
+### On the workbench
+
+| Project | Inside |
+| --- | --- |
+| [**Axiomara**](https://www.myghostheart.com/apps/) | Pick up a missed task, track a habit and rebuild today’s plan. |
+| [**Deal Vector**](https://www.myghostheart.com/apps/) | Check what a sale actually puts in your pocket after costs and fees. |
+| [**GhostHeart Studios**](https://github.com/ghostheart5/ghostheart-website) | Explore the code behind the studio website. |
+
+<p align="center"><strong>GhostHeart Protected. GhostHeart built.</strong></p>
