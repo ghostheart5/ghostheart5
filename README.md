@@ -6,7 +6,7 @@
 
 ## I write code. I write songs. Both start with a fight.
 
-I’m **Dom Radetski**, the developer and songwriter behind GhostHeart Studios™.
+**GhostHeart** · Apps and original songs from **GhostHeart Studios™**.
 
 Sometimes the fight is getting a day back on track after the first thing goes wrong. Sometimes it’s getting someone to hear a voice they’ve spent years talking over.
 
